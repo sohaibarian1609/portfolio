@@ -20,7 +20,7 @@ I play soccer and badminton, and I like going to the gym. When I feel like gamin
 
 ## Where I’ve lived
 
-Herat is my hometown. I spent about 12 years and five months in Pakistan before moving in December 2024. I’ve also lived in India and Iran, and I’ve visited Qatar.
+My hometown is Herat, Afghanistan. I’ve also lived in India and Pakistan. I spent two and a half years in Pakistan before moving to the United States in December 2024. I live in the U.S. now, and I’ve visited Iran and Qatar.
 
 <style>
 .about-places { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.5rem; }
