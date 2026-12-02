@@ -4,17 +4,23 @@ permalink: /about/
 comments: true
 show_reading_time: false
 title: About Me
-description: ""
-profile_name: ""
 ---
 
-{% if page.profile_name != empty %}
-## {{ page.profile_name }}
-{% endif %}
+## Hi, I’m Ahmad Sohaib Arian
 
-## Where I’m from
+I’m 18, I have three siblings, and I’m from Herat, Afghanistan. I’m an aspiring programmer getting back into something I’ve loved since I was 14.
 
-I’m from Afghanistan.
+## How I got into coding
+
+I started coding at 14. I stopped for personal reasons, and over time I forgot a lot of what I’d learned. I still love coding, though, and I want to learn it again. This portfolio is one of the things I’m working on as I get back into it.
+
+## What I do for fun
+
+I play soccer and badminton, and I like going to the gym. When I feel like gaming, I play Call of Duty or Minecraft. What I love about Minecraft is that I can come up with a build and work on it block by block. Games like that give me room to be creative and something to show for the time I put in.
+
+## Where I’ve lived
+
+Herat is my hometown. I spent about 12 years and five months in Pakistan before moving in December 2024. I’ve also lived in India and Iran, and I’ve visited Qatar.
 
 <style>
 .about-places { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.5rem; }
@@ -46,8 +52,8 @@ I’m from Afghanistan.
   <figcaption><strong>India</strong> · I visited the Taj Mahal in Agra.</figcaption>
 </figure>
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Azadi_Tower_-_Tehran_City.jpg" alt="Azadi Tower, Tehran in Iran">
-  <figcaption><strong>Iran</strong> · Azadi Tower, Tehran</figcaption>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Milad_tower_in_iran.jpg" alt="Milad Tower in Tehran, Iran" style="object-fit: contain">
+  <figcaption><strong>Iran</strong> · I visited Borj-e Milad (Milad Tower) in Tehran.</figcaption>
 </figure>
 </div>
 
@@ -58,6 +64,6 @@ I’m from Afghanistan.
   <li><a href="https://commons.wikimedia.org/wiki/File:Doha_Skyline.jpg">Doha skyline</a> by Martin Belam · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
   <li><a href="https://commons.wikimedia.org/wiki/File:FaisalMasjid.jpg">Faisal Mosque, Islamabad</a> by Imrankw · Public domain</li>
   <li><a href="https://commons.wikimedia.org/wiki/File:Tajmahal.JPG">Taj Mahal, Agra</a> by Wrdsmth · Public domain</li>
-  <li><a href="https://commons.wikimedia.org/wiki/File:Azadi_Tower_-_Tehran_City.jpg">Azadi Tower, Tehran</a> by Hooperag · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Milad_tower_in_iran.jpg">Milad Tower, Tehran</a> by Fftyuioo · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li>
 </ul>
 </details>
