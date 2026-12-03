@@ -73,6 +73,10 @@ My hometown is Herat, Afghanistan. I’ve also lived in India and Pakistan. I sp
     }
 </script>
 
+## My education
+
+I went to school in Afghanistan for nine years. After moving to the U.S., I spent my sophomore and junior years at Mount Miguel High School. I now attend Del Norte High School and take a class at Palomar College.
+
 ## How I got into coding
 
 I started coding at 14. I stopped for personal reasons, and over time I forgot a lot of what I’d learned. I still love coding, though, and I want to learn it again. This portfolio is one of the things I’m working on as I get back into it.
