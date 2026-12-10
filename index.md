@@ -5,6 +5,14 @@ hide: true
 show_reading_time: false
 ---
 
+## My Race · Winter Track
+
+Click the track and drive the red car to the right across the starting line. Complete two laps to win.
+
+<iframe title="My Race on Winter Track" src="{{ '/winter-race/' | relative_url }}" style="display:block;width:100%;height:auto;aspect-ratio:2.3;border:0;border-radius:12px"></iframe>
+
+[Open the race in a new tab]({{ '/winter-race/' | relative_url }}){:target="_blank" rel="noopener"}
+
 Hi! My name is [Your Full Name]
 
 ### Development Environment
