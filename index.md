@@ -13,6 +13,22 @@ Click the track and drive the red car to the right across the starting line. Com
 
 [Open the race in a new tab]({{ '/winter-race/' | relative_url }}){:target="_blank" rel="noopener"}
 
+## Pip’s First Christmas
+
+Walk up to Princess Holly, the pilot, and the ship to discover why a little alien needs a Christmas star.
+
+<iframe loading="lazy" title="Pip’s First Christmas" src="{{ '/holiday-games/pip.html' | relative_url }}" style="display:block;width:100%;aspect-ratio:2.3;height:auto;border:0;border-radius:12px"></iframe>
+
+[Play Pip’s First Christmas in a new tab]({{ '/holiday-games/pip.html' | relative_url }}){:target="_blank" rel="noopener"}
+
+## Snowfall Cookie Dash
+
+Dodge four winter monsters and collect all ten chocolate-chip cookies for Santa.
+
+<iframe loading="lazy" title="Snowfall Cookie Dash" src="{{ '/holiday-games/cookies.html' | relative_url }}" style="display:block;width:100%;aspect-ratio:2.3;height:auto;border:0;border-radius:12px"></iframe>
+
+[Play Snowfall Cookie Dash in a new tab]({{ '/holiday-games/cookies.html' | relative_url }}){:target="_blank" rel="noopener"}
+
 Hi! My name is [Your Full Name]
 
 ### Development Environment
