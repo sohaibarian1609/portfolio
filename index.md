@@ -29,6 +29,14 @@ Dodge four winter monsters and collect all ten chocolate-chip cookies for Santa.
 
 [Play Snowfall Cookie Dash in a new tab]({{ '/holiday-games/cookies.html' | relative_url }}){:target="_blank" rel="noopener"}
 
+## The Christmas Biscuit Shift
+
+Bake 6 cookies to unlock the candy-cane cutter, 16 to light the elf oven, and 30 to earn the Golden Conductor Badge.
+
+<iframe loading="lazy" title="The Christmas Biscuit Shift" src="{{ '/holiday-games/biscuit.html' | relative_url }}" style="display:block;width:100%;aspect-ratio:2.3;height:auto;border:0;border-radius:12px"></iframe>
+
+[Play The Christmas Biscuit Shift in a new tab]({{ '/holiday-games/biscuit.html' | relative_url }}){:target="_blank" rel="noopener"}
+
 Hi! My name is [Your Full Name]
 
 ### Development Environment

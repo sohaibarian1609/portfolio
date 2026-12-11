@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Christmas Biscuit Shift</title>
+<style>
+body{margin:0;background:#071830;color:white;font:600 15px system-ui;display:grid;min-height:100dvh;align-content:center}
+#gameContainer{position:relative;overflow:hidden;width:min(100vw,calc((100dvh - 44px)*2.77));aspect-ratio:1243/448;margin:auto;background:center/100% 100%}
+canvas{position:absolute}
+nav{display:flex;align-items:center;justify-content:center;gap:2vw;height:44px;font-size:clamp(10px,1.6vw,15px)}
+button{background:#ccefff;color:#071830;border:0;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+</style>
+<div id="gameContainer" tabindex="0" aria-label="The Christmas Biscuit Shift"></div>
+<nav>Tap the cookie to bake. Earn rewards at 6, 16 and 30 cookies. <button id="restart">Restart</button></nav>
+<script type="module">
+import {GameControl,gameLevelClasses} from './biscuit.js';
+const track=document.querySelector('#gameContainer');
+const environment={
+  get innerWidth(){return track.clientWidth},
+  get innerHeight(){return track.clientHeight}
+};
+const race=new GameControl({path:'.',gameContainer:track,environment},gameLevelClasses);
+race.start();
+track.addEventListener('pointerdown',()=>track.focus({preventScroll:true}));
+document.querySelector('#restart').onclick=()=>location.reload();
+</script>
+</html>
