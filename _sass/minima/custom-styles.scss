@@ -31,3 +31,40 @@
 
 // FRQ Interactive Lesson Styles (popcorn hacks, drag-drop, visualizer, quiz, game)
 @import "nighthawk/frq-interactive";
+
+
+// About Me uses the OCS responsive card grid with the image above the title.
+.about-places.ocs__grid--card {
+  .ocs__thumbnail-link {
+    flex-direction: column;
+
+    &:focus-visible {
+      outline: 3px solid var(--pref-accent-color);
+      outline-offset: 4px;
+    }
+
+    &:hover h3, &:focus-visible h3 {
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+  }
+
+  img.ocs__image-frame {
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 35%;
+    margin: 0;
+
+    &.place-flag {
+      aspect-ratio: 2 / 1;
+      object-fit: contain;
+      object-position: center;
+    }
+  }
+
+  .ocs__card-description {
+    margin-bottom: 0;
+  }
+}
