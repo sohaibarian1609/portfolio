@@ -46,7 +46,7 @@ Bake 6 cookies to unlock the candy-cane cutter, 16 to light the elf oven, and 30
 > SASS Mixins examples and code, explore these topics by clicking standard OCS SASS buttons.
 
 <div class="ocs__links">
-    <a class="ocs__btn" href="{{site.baseurl}}/github/pages/about_sass_buttons/">
+    <a class="ocs__btn" href="https://pages.opencodingsociety.com/sass/buttons-grammar1">
         Buttons Lesson
     </a>
     <a class="ocs__btn" href="https://github.com/Open-Coding-Society/pages/blob/main/_sass/open-coding/mixins/_buttons.scss">
@@ -99,7 +99,7 @@ Bake 6 cookies to unlock the candy-cane cutter, 16 to light the elf oven, and 30
     <a class="ocs__btn alert-green iridescent" href="{{site.baseurl}}/game/essentials/variables">
         JS Variables
     </a>
-    <a class="ocs__btn alert-yellow iridescent" href="{{site.baseurl}}/navigation/sass">
+    <a class="ocs__btn alert-yellow iridescent" href="https://pages.opencodingsociety.com/navigation/sass/">
        SASS
     </a>
     <a class="ocs__btn alert-yellow iridescent" href="{{site.baseurl}}/gamerunner">
