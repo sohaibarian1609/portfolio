@@ -5,6 +5,8 @@ hide: true
 show_reading_time: false
 ---
 
+Hi! My name is Ahmad Sohaib Arian.
+
 ## My Race · Winter Track
 
 Click the track and drive the red car to the right across the starting line. Complete two laps to win.
@@ -37,14 +39,7 @@ Bake 6 cookies to unlock the candy-cane cutter, 16 to light the elf oven, and 30
 
 [Play The Christmas Biscuit Shift in a new tab]({{ '/holiday-games/biscuit.html' | relative_url }}){:target="_blank" rel="noopener"}
 
-Hi! My name is [Your Full Name]
-
-### Development Environment
-
-
 <!-- markdownlint-disable MD033 MD046 -->
-
-Hi! My name is [Your Full Name]
 
 ## Learning Buttons
 

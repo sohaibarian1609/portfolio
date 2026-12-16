@@ -85,9 +85,8 @@ I started coding at 14. I stopped for personal reasons, and over time I forgot a
 
 I play soccer and badminton, and I like going to the gym. When I feel like gaming, I play Call of Duty or Minecraft. What I love about Minecraft is that I can come up with a build and work on it block by block. Games like that give me room to be creative and something to show for the time I put in.
 
-<comment>
-Photo gallery
-</comment>
+## Photo gallery
+
 {% comment %}
 Assign the one-per-line front matter list for the gallery iteration.
 {% endcomment %}
